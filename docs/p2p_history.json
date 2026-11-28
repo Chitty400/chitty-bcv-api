@@ -4905,23 +4905,26 @@
     "ves": {
       "medianas_del_dia": [
         1100.67,
-        1108.05
+        1108.05,
+        1098.46
       ],
-      "tasa_final_promedio": 1104.36
+      "tasa_final_promedio": 1102.39
     },
     "cop": {
       "medianas_del_dia": [
         3473.97,
-        3470.0
+        3470.0,
+        3463.93
       ],
-      "tasa_final_promedio": 3471.98
+      "tasa_final_promedio": 3469.3
     },
     "eur": {
       "medianas_del_dia": [
         1207.32,
-        1215.3
+        1215.3,
+        1204.9
       ],
-      "tasa_final_promedio": 1211.31
+      "tasa_final_promedio": 1209.17
     }
   }
 }
