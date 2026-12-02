@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:30:17Z",
+  "updated_at": "2026-12-02T00:54:00Z",
   "tasa_bcv": 932.0864,
   "tasas": {
     "usd": 932.0864,
@@ -7,9 +7,9 @@
   },
   "adelantada": null,
   "ipc": {
-    "fecha": "2026-10",
-    "indice": 733714624268083.5,
-    "variacion_mensual": 6.2,
-    "variacion_anual": 376.9
+    "fecha": "2026-11",
+    "indice": 760862065366002.0,
+    "variacion_mensual": 3.7,
+    "variacion_anual": 306.83
   }
 }
