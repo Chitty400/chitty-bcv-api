@@ -5384,27 +5384,30 @@
         1064.41,
         1065.06,
         1065.62,
-        1068.22
+        1068.22,
+        1070.52
       ],
-      "tasa_final_promedio": 1065.83
+      "tasa_final_promedio": 1066.77
     },
     "cop": {
       "medianas_del_dia": [
         3494.89,
         3505.0,
         3505.0,
-        3458.37
+        3458.37,
+        3458.25
       ],
-      "tasa_final_promedio": 3490.81
+      "tasa_final_promedio": 3484.3
     },
     "eur": {
       "medianas_del_dia": [
         1144.67,
         1145.37,
         1145.64,
-        1147.69
+        1147.69,
+        1150.6
       ],
-      "tasa_final_promedio": 1145.84
+      "tasa_final_promedio": 1146.79
     }
   }
 }
