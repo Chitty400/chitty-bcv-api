@@ -5631,23 +5631,26 @@
     "ves": {
       "medianas_del_dia": [
         1111.01,
-        1130.03
+        1130.03,
+        1122.5
       ],
-      "tasa_final_promedio": 1120.52
+      "tasa_final_promedio": 1121.18
     },
     "cop": {
       "medianas_del_dia": [
         3388.28,
-        3394.14
+        3394.14,
+        3396.0
       ],
-      "tasa_final_promedio": 3391.21
+      "tasa_final_promedio": 3392.81
     },
     "eur": {
       "medianas_del_dia": [
         1187.33,
-        1208.01
+        1208.01,
+        1199.95
       ],
-      "tasa_final_promedio": 1197.67
+      "tasa_final_promedio": 1198.43
     }
   }
 }
