@@ -1,16 +1,11 @@
 {
-  "updated_at": "2026-12-26T11:29:04Z",
+  "updated_at": "2026-12-28T13:56:57Z",
   "tasa_bcv": 949.2226,
   "tasas": {
     "usd": 949.2226,
     "eur": 1012.83000642
   },
-  "adelantada": {
-    "usd": 949.2226,
-    "eur": 1012.83000642,
-    "aplica_desde": "2026-12-28",
-    "scrapeada_en": "2026-12-26T07:29:04-04:00"
-  },
+  "adelantada": null,
   "ipc": {
     "fecha": "2026-11",
     "indice": 760862065366002.0,
