@@ -5730,5 +5730,26 @@
       ],
       "tasa_final_promedio": 1182.24
     }
+  },
+  "2026-12-29": {
+    "tasa_bcv": 949.2226,
+    "ves": {
+      "medianas_del_dia": [
+        1100.0
+      ],
+      "tasa_final_promedio": 1100.0
+    },
+    "cop": {
+      "medianas_del_dia": [
+        3416.9
+      ],
+      "tasa_final_promedio": 3416.9
+    },
+    "eur": {
+      "medianas_del_dia": [
+        1175.46
+      ],
+      "tasa_final_promedio": 1175.46
+    }
   }
 }
