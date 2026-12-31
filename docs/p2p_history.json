@@ -5792,21 +5792,24 @@
     "tasa_bcv": 950.6469,
     "ves": {
       "medianas_del_dia": [
-        1138.31
+        1138.31,
+        1121.1
       ],
-      "tasa_final_promedio": 1138.31
+      "tasa_final_promedio": 1129.7
     },
     "cop": {
       "medianas_del_dia": [
-        3450.0
+        3450.0,
+        3440.63
       ],
-      "tasa_final_promedio": 3450.0
+      "tasa_final_promedio": 3445.32
     },
     "eur": {
       "medianas_del_dia": [
-        1211.39
+        1211.39,
+        1189.83
       ],
-      "tasa_final_promedio": 1211.39
+      "tasa_final_promedio": 1200.61
     }
   }
 }
