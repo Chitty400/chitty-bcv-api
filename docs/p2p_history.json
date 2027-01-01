@@ -5814,5 +5814,26 @@
       ],
       "tasa_final_promedio": 1196.94
     }
+  },
+  "2027-01-01": {
+    "tasa_bcv": 950.7704,
+    "ves": {
+      "medianas_del_dia": [
+        1132.63
+      ],
+      "tasa_final_promedio": 1132.63
+    },
+    "cop": {
+      "medianas_del_dia": [
+        3433.72
+      ],
+      "tasa_final_promedio": 3433.72
+    },
+    "eur": {
+      "medianas_del_dia": [
+        1201.49
+      ],
+      "tasa_final_promedio": 1201.49
+    }
   }
 }
